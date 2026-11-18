@@ -22,6 +22,10 @@ Disorder." *Cureus* 2025; 17(12): e98976.
 [doi:10.7759/cureus.98976](https://doi.org/10.7759/cureus.98976) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12790696).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 7 has the caption "Test-retest scores, Pearson correlation (r), and intraclass correlation
@@ -206,7 +210,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (funding statement). "This study was funded by Department of Health Research, Indian Council for Medical Research (vide file number: R.11012/12/2021-GIA/HR)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
